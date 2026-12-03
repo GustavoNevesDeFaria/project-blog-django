@@ -11,3 +11,4 @@ Utilizar projeto para prativar tecnicas de desenvolvimento e aprimorar habilidad
 `. venv/bin/activate`
 
 `python.exe -m pip install --upgrade pip` -> Utilize esse comando para atualizar a versão do pip, pois muitas vezes ele vem desatualizado.
+
