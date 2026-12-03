@@ -1,4 +1,13 @@
 # Blog criado por Gustavo Neves
 
-# Objetivo:
+## Objetivo:
 Utilizar projeto para prativar tecnicas de desenvolvimento e aprimorar habilidades
+
+## Comandos 
+`python -m venv venv` -> Criando ambiente virtual para instalar nossas dependencias
+
+`.venv/Scripts/Activate.ps1` -> Ativando ambiente virtual no Windows.
+### No Mac o comando seria: 
+`. venv/bin/activate`
+
+`python.exe -m pip install --upgrade pip` -> Utilize esse comando para atualizar a versão do pip, pois muitas vezes ele vem desatualizado.
