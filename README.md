@@ -12,3 +12,4 @@ Utilizar projeto para prativar tecnicas de desenvolvimento e aprimorar habilidad
 
 `python.exe -m pip install --upgrade pip` -> Utilize esse comando para atualizar a versão do pip, pois muitas vezes ele vem desatualizado.
 
+`docker-compose run --build djangoapp runserver.sh` para rodar a aplicação

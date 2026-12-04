@@ -1,10 +1,10 @@
 {
-  "window.zoomLevel": 0.2,
-  "editor.fontSize": 20,
+  "window.zoomLevel": 0,
+  "editor.fontSize": 15,
   "editor.hover.enabled": true,
   "workbench.startupEditor": "none",
   "explorer.compactFolders": false,
-  "terminal.integrated.fontSize": 20,
+  "terminal.integrated.fontSize": 15,
   "editor.rulers": [80, 120],
   "workbench.colorTheme": "OM Theme (Default Dracula Italic)",
   "workbench.iconTheme": "material-icon-theme",
