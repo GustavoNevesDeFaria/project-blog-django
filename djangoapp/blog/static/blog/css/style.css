@@ -172,8 +172,8 @@ html,
   flex-grow: 1;
 }
 
-/* Sections */
-.section-content-wide {
+/* Sections */ 
+.section-content-wide { 
   max-width: var(--mw-grid);
 }
 
