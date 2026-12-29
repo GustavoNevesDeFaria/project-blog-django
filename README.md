@@ -16,3 +16,5 @@ Utilizar projeto para prativar tecnicas de desenvolvimento e aprimorar habilidad
 
 `pip install pillow` -> comando usaod para o ambiente virtual do vscode reconhecer o pillow usado na aplicação.
 
+`pip install django-summernote` -> Comando usado para integrar o editor de texto rico Summernote.
+

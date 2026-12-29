@@ -44,8 +44,13 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    
+    #Myapps
     'blog',
     'site_setup',
+    
+    #Summernote
+    'django_summernote',
 ]
 
 MIDDLEWARE = [
@@ -132,6 +137,37 @@ USE_TZ = True
 STATIC_URL = 'static/'
 # /data/web/static
 STATIC_ROOT = DATA_DIR / 'static'
+
+MEDIA_URL = 'media/'
+# /data/web/media   
+MEDIA_ROOT = DATA_DIR / 'media'
+
+SUMMERNOTE_CONFIG = {
+    'summernote': {
+        # Toolbar customization
+        # https://summernote.org/deep-dive/#custom-toolbar-popover
+        'toolbar': [
+            ['style', ['style', ]],
+            ['font', ['bold', 'italic', 'clear']],
+            ['color', ['color']],
+            ['para', ['ul', 'ol', 'paragraph', 'hr', ]],
+            ['table', ['table']],
+            ['insert', ['link', 'picture']],
+            ['view', ['fullscreen', 'codeview', 'undo', 'redo']],
+        ],
+        'codemirror': {
+            'mode': 'htmlmixed',
+            'lineNumbers': 'true',
+            'lineWrapping': 'true',
+            'theme': 'dracula',
+        },
+    },
+    'css': (
+        '//cdnjs.cloudflare.com/ajax/libs/codemirror/6.65.7/theme/dracula.min.css',
+    ),
+    'attachment_filesize_limit': 30 * 1024 * 1024, # 30 Mbps
+    'attachment_model': 'blog.PostAttachment',
+}
 
 
 # Email
